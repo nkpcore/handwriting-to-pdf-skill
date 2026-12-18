@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+work/
+output*.pdf
+.DS_Store
+Thumbs.db
